@@ -1,0 +1,43 @@
+[INFO] [launch]: All log files can be found below /home/harsh/.ros/log/2026-11-22-15-29-53-188364-hercules-40950
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [obstacle_detector-1]: process started with pid [41006]
+[INFO] [rviz2-2]: process started with pid [41007]
+[rviz2-2] [INFO] [1795341593.597399181] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-2] [INFO] [1795341593.597553412] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[rviz2-2] [INFO] [1795341593.619822029] [rviz2]: Stereo is NOT SUPPORTED
+[obstacle_detector-1] [0m[INFO] [1795341593.993585697] [obstacle_detector]: Detector started: stop < 0.55 m, clear > 0.65 m, speed 0.1 m/s, sector +/-15.0 deg, scan timeout 1.0 s[0m
+[obstacle_detector-1] [0m[INFO] [1795341594.083460691] [obstacle_detector]: PATH CLEAR at 1.31 m - MOVING[0m
+[obstacle_detector-1] [0m[INFO] [1795341594.287211961] [obstacle_detector]: MOVING, nearest = 1.31 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341596.287590231] [obstacle_detector]: MOVING, nearest = 1.10 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341598.288024639] [obstacle_detector]: MOVING, nearest = 0.92 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341600.289449666] [obstacle_detector]: MOVING, nearest = 0.71 m[0m
+[obstacle_detector-1] [33m[WARN] [1795341601.888623251] [obstacle_detector]: OBSTACLE DETECTED at 0.55 m - STOPPING[0m
+[obstacle_detector-1] [0m[INFO] [1795341602.297623383] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341604.494331845] [obstacle_detector]: STOPPED, nearest = 0.55 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341606.691165003] [obstacle_detector]: STOPPED, nearest = 0.55 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341608.697350696] [obstacle_detector]: STOPPED, nearest = 0.55 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341610.886723549] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341612.904005108] [obstacle_detector]: STOPPED, nearest = 0.56 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341615.093677267] [obstacle_detector]: STOPPED, nearest = 0.55 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341617.094231883] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341619.096545709] [obstacle_detector]: STOPPED, nearest = 0.55 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341621.292630371] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341623.297749508] [obstacle_detector]: STOPPED, nearest = 0.56 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341625.500300370] [obstacle_detector]: STOPPED, nearest = 0.56 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341627.699042443] [obstacle_detector]: STOPPED, nearest = 0.56 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341629.893883180] [obstacle_detector]: STOPPED, nearest = 0.55 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341631.896646454] [obstacle_detector]: STOPPED, nearest = 0.56 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341634.101909181] [obstacle_detector]: STOPPED, nearest = 0.55 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341636.296074729] [obstacle_detector]: STOPPED, nearest = 0.56 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341638.301786366] [obstacle_detector]: STOPPED, nearest = 0.57 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341639.705629780] [obstacle_detector]: PATH CLEAR at 2.27 m - MOVING[0m
+[obstacle_detector-1] [0m[INFO] [1795341640.307964084] [obstacle_detector]: MOVING, nearest = 2.22 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341642.506909657] [obstacle_detector]: MOVING, nearest = 2.01 m[0m
+[obstacle_detector-1] [0m[INFO] [1795341644.704417231] [obstacle_detector]: MOVING, nearest = 1.79 m[0m
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [rviz2-2]: sending signal 'SIGINT' to process[rviz2-2]
+[INFO] [obstacle_detector-1]: sending signal 'SIGINT' to process[obstacle_detector-1]
+[rviz2-2] [INFO] [1795341644.739842045] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [rviz2-2]: process has finished cleanly [pid 41007]
+[obstacle_detector-1] [0m[INFO] [1795341645.032718823] [obstacle_detector]: Shutting down - stop command sent.[0m
+[INFO] [obstacle_detector-1]: process has finished cleanly [pid 41006]

@@ -1,0 +1,53 @@
+[INFO] [launch]: All log files can be found below /home/harsh/.ros/log/2026-11-20-23-27-10-555509-hercules-199729
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [obstacle_detector-1]: process started with pid [199760]
+[INFO] [rviz2-2]: process started with pid [199761]
+[rviz2-2] [INFO] [1795197431.595806738] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-2] [INFO] [1795197431.596054706] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[rviz2-2] [INFO] [1795197431.650235040] [rviz2]: Stereo is NOT SUPPORTED
+[obstacle_detector-1] [0m[INFO] [1795197431.992625014] [obstacle_detector]: Detector started: stop < 0.55 m, clear > 0.65 m, speed 0.1 m/s, sector +/-15.0 deg, scan timeout 1.0 s[0m
+[obstacle_detector-1] [0m[INFO] [1795197432.132788905] [obstacle_detector]: PATH CLEAR at 1.33 m - MOVING[0m
+[obstacle_detector-1] [0m[INFO] [1795197432.343527013] [obstacle_detector]: MOVING, nearest = 1.31 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197434.352921993] [obstacle_detector]: MOVING, nearest = 1.11 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197436.356732846] [obstacle_detector]: MOVING, nearest = 0.91 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197438.552309247] [obstacle_detector]: MOVING, nearest = 0.69 m[0m
+[obstacle_detector-1] [33m[WARN] [1795197440.157390799] [obstacle_detector]: OBSTACLE DETECTED at 0.53 m - STOPPING[0m
+[obstacle_detector-1] [0m[INFO] [1795197440.557560575] [obstacle_detector]: STOPPED, nearest = 0.53 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197442.564085227] [obstacle_detector]: STOPPED, nearest = 0.53 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197444.764455979] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197446.767681027] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197448.964625672] [obstacle_detector]: STOPPED, nearest = 0.53 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197451.165728782] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197453.168712198] [obstacle_detector]: STOPPED, nearest = 0.53 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197455.367438160] [obstacle_detector]: STOPPED, nearest = 0.53 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197457.565814960] [obstacle_detector]: STOPPED, nearest = 0.52 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197459.568724119] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197461.767000701] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197463.965170201] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197465.967476379] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197468.166671262] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197470.364724367] [obstacle_detector]: STOPPED, nearest = 0.53 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197472.367272770] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197474.367371833] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197476.568772864] [obstacle_detector]: STOPPED, nearest = 0.53 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197478.572876108] [obstacle_detector]: STOPPED, nearest = 0.53 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197480.767721647] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197482.970380174] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197484.976638061] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197487.168347301] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197489.168692996] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197491.169487893] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197493.366516045] [obstacle_detector]: STOPPED, nearest = 0.53 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197495.381074005] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197497.570460094] [obstacle_detector]: STOPPED, nearest = 0.54 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197499.180043481] [obstacle_detector]: PATH CLEAR at 2.26 m - MOVING[0m
+[obstacle_detector-1] [0m[INFO] [1795197499.575281583] [obstacle_detector]: MOVING, nearest = 2.22 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197501.581288090] [obstacle_detector]: MOVING, nearest = 2.02 m[0m
+[obstacle_detector-1] [0m[INFO] [1795197503.790515378] [obstacle_detector]: MOVING, nearest = 1.81 m[0m
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [rviz2-2]: sending signal 'SIGINT' to process[rviz2-2]
+[INFO] [obstacle_detector-1]: sending signal 'SIGINT' to process[obstacle_detector-1]
+[rviz2-2] [INFO] [1795197504.232993938] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [rviz2-2]: process has finished cleanly [pid 199761]
+[obstacle_detector-1] [0m[INFO] [1795197504.617477664] [obstacle_detector]: Shutting down - stop command sent.[0m
+[INFO] [obstacle_detector-1]: process has finished cleanly [pid 199760]
